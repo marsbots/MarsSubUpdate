@@ -8,7 +8,26 @@
     "extension_logo": "",
     "versions": {
       "0.1.0": {
-        "company": { "name": "MARSUB" },
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.oakd-cam",
+    "name": "OAK-D Camera (DepthAI)",
+    "description": "OAK-D-SR colour camera + stereo depth with centre-distance JSON (official Luxonis DepthAI SDK, no VIO)",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-cam-0.5.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.5.0": {
+        "company": {
+          "name": "MARSUB"
+        },
         "type": "camera",
         "permissions": {}
       }
