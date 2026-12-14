@@ -1,5 +1,11 @@
 {
-  "latest": "0.4.6",
-  "download_url": "https://github.com/hgh680918/MARSUB-PI/releases/download/v0.4.6/image_2026-12-04-marsub-companion-0.4.6.img.xz",
-  "release_url": "https://github.com/hgh680918/MARSUB-PI/releases/tag/v0.4.6"
+  "latest": "0.4.28",
+  "download_url": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-v0.4.28/marsub-companion-0.4.28-ab.img.xz",
+  "release_url": "https://github.com/marsbots/MarsSubUpdate/releases/tag/pi-v0.4.28",
+  "sha256": "40a51d9d58fd11dec09de6a1a469a4315e261b7392669b6854e3f13b00d3d248",
+  "slot_image_url": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-v0.4.28/marsub-slot-0.4.28.img.xz",
+  "slot_sha256": "ab694f1d81fdb52e57d7bc96788f7166db4a2232ddf6358cff312df4d289e037",
+  "boot_url": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-v0.4.28/marsub-boot-0.4.28.tar.gz",
+  "boot_sha256": "b23d0aaaf7f18cf36c021ade00f2fee66b2cc10a71ebd260a2c00e0317930913",
+  "layout": "ab-3part"
 }
