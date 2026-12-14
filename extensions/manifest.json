@@ -17,23 +17,6 @@
     }
   },
   {
-    "identifier": "marsub.core-bootstrap",
-    "name": "MARSUB Core Update (one-time)",
-    "description": "Installs the MARSUB Pi core update without reflashing the SD card. Removes itself afterwards; future updates appear in Pi Setup.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.33/marsub-core-bootstrap.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.4.33": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.oakd-cam",
     "name": "OAK-D Camera (DepthAI)",
     "description": "OAK-D-SR colour camera + stereo depth with centre-distance JSON (official Luxonis DepthAI SDK, no VIO)",
@@ -46,6 +29,23 @@
           "name": "MARSUB"
         },
         "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.core-bootstrap",
+    "name": "MARSUB Core Update (one-time)",
+    "description": "Installs the MARSUB Pi core update without reflashing the SD card. Removes itself afterwards; future updates appear in Pi Setup.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.34/marsub-core-bootstrap.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.4.34": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
         "permissions": {}
       }
     }
