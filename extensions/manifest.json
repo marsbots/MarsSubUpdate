@@ -34,6 +34,74 @@
     }
   },
   {
+    "identifier": "marsub.d405-cam",
+    "name": "D405 Color Camera",
+    "description": "Intel RealSense D405 color stream to the ground station (H.264 UDP 5602)",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.h264-cam",
+    "name": "H264 USB Camera",
+    "description": "H264 USB (UVC) camera stream to the ground station (H.264 UDP 5600)",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/h264-cam-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.imx462-cam",
+    "name": "IMX462 Camera",
+    "description": "IMX462 CSI camera (libcamera H.264 UDP 5601); enables the imx462 overlay on first start",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/imx462-cam-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.lidar-vls-h5",
+    "name": "VLS-H5 Lidar",
+    "description": "Benewake VLS-H5 lidar configuration daemon and angle-offset support",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/lidar-vls-h5-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      }
+    }
+  },
+  {
     "identifier": "marsub.oakd-cam",
     "name": "OAK-D Camera (DepthAI)",
     "description": "OAK-D-SR colour camera + stereo depth with centre-distance JSON (official Luxonis DepthAI SDK, no VIO)",
