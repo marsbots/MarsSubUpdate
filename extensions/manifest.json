@@ -2,7 +2,7 @@
   {
     "identifier": "marsub.rov-scanner",
     "name": "MV-SUA630M Camera (Scanner)",
-    "description": "360 underwater scanner camera streamer (MJPEG on port 8766)",
+    "description": "Underwater scanner camera (MV-SUA630M, MJPEG port 8766). CW90 rotated 768x960 for MARSUB. Wait ~10 s after install for the stream to start. Device Controls: resolution, auto exposure, exposure, gain, gamma, contrast.",
     "docker": null,
     "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-1/rov-scanner-0.1.4.zip",
     "extension_logo": "",
