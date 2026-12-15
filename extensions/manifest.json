@@ -17,23 +17,6 @@
     }
   },
   {
-    "identifier": "marsub.core-bootstrap",
-    "name": "MARSUB Core Update (one-time)",
-    "description": "Installs the MARSUB Pi core update without reflashing the SD card. Removes itself afterwards; future updates appear in Pi Setup.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.43/marsub-core-bootstrap.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.4.43": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.d405-cam",
     "name": "D405 Color Camera",
     "description": "Intel RealSense D405 color stream to the ground station (H.264 UDP 5602)",
@@ -114,6 +97,23 @@
           "name": "MARSUB"
         },
         "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.core-bootstrap",
+    "name": "MARSUB Core Update (one-time)",
+    "description": "Installs the MARSUB Pi core update without reflashing the SD card. Removes itself afterwards; future updates appear in Pi Setup.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.44/marsub-core-bootstrap.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.4.44": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
         "permissions": {}
       }
     }
