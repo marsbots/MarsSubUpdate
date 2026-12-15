@@ -4,7 +4,7 @@
     "name": "ROV Scanner Camera",
     "description": "360 underwater scanner camera streamer (MJPEG on port 8766)",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-1/rov-scanner-0.1.1.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-1/rov-scanner-0.1.2.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -15,6 +15,13 @@
         "permissions": {}
       },
       "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
         "company": {
           "name": "MARSUB"
         },
