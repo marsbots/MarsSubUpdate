@@ -100,22 +100,5 @@
         "permissions": {}
       }
     }
-  },
-  {
-    "identifier": "marsub.core-bootstrap",
-    "name": "MARSUB Core Update (one-time)",
-    "description": "Installs the MARSUB Pi core update without reflashing the SD card. Removes itself afterwards; future updates appear in Pi Setup.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.44/marsub-core-bootstrap.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.4.44": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
   }
 ]
