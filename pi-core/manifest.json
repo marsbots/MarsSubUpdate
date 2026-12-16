@@ -1,8 +1,8 @@
 {
-  "latest": "0.4.72",
-  "download_url": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.72/marsub-core-0.4.72.tar.gz",
-  "sha256": "24041195a6fae093fa86c61517de6adfab3f19fd5b537235b01b4963cac49ca0",
-  "release_url": "https://github.com/marsbots/MarsSubUpdate/releases/tag/pi-core-v0.4.72",
+  "latest": "0.4.73",
+  "download_url": "https://github.com/marsbots/MarsSubUpdate/releases/download/pi-core-v0.4.73/marsub-core-0.4.73.tar.gz",
+  "sha256": "d023155563d89b559f7d91b6cfe59983a47e63f234e6f610c9886faecb07222b",
+  "release_url": "https://github.com/marsbots/MarsSubUpdate/releases/tag/pi-core-v0.4.73",
   "min_image": "0.4.8",
   "notes": "Pi services and web UI"
 }
