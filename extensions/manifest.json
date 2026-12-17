@@ -190,44 +190,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-cam",
-    "name": "D405 Color Camera",
-    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.6.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.1": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.2": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.6": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.d405-tracker",
     "name": "D405 Object Tracker",
     "description": "D405 target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8098. Operator-adjustable gate thresholds in percent via /config API and PC Gates dialog (similarity, negative, 3D geometry and depth continuity), applied live and persisted in tracker_config.json. Default reacq_ref_pct tuned to 80% from field testing.",
@@ -431,6 +393,51 @@
           "name": "MARSUB"
         },
         "type": "system",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-cam",
+    "name": "D405 Color Camera",
+    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.7.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.6": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
         "permissions": {}
       }
     }
