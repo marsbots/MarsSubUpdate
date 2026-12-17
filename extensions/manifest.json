@@ -224,23 +224,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "Intel RealSense D405 color stream with host-side object detection and tracking overlay (Lighthouse NanoDet ONNX + IoU tracker, H.264 UDP 5602, /tracks.json :8098). Stop d405-cam while running: the D405 has a single device owner.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.1.0.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.oakd-tracker",
     "name": "OAK-D Object Tracker",
     "description": "OAK-D color + stereo depth with host-side object detection/tracking overlay (DepthAI color/depth pipeline + NanoDet ONNX + IoU tracker, MJPEG /stream.mjpg :8096, /tracks.json, /depth.json). Stop oakd-cam while running: OAK-D has a single device owner.",
@@ -291,6 +274,30 @@
           "name": "MARSUB"
         },
         "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension based on D405 Color Camera. Target-only mode: tracks only the user-selected box (persisted across service restarts) with KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves /tracks.json, /overlay.svg and annotated /stream.mjpg on :8098.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.6.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.2.6": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
         "permissions": {}
       }
     }
