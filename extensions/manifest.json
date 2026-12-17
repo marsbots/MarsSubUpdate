@@ -236,5 +236,22 @@
         "permissions": {}
       }
     }
+  },
+  {
+    "identifier": "marsub.oakd-depth",
+    "name": "OAK-D Depth Distance",
+    "description": "OAK-D centre-distance measurement from on-device stereo depth (DepthAI SDK). Serves /depth.json on :8096 and writes /home/pi/oakd-depth.json. Stop oakd-cam while running: OAK-D has a single device owner.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-depth-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      }
+    }
   }
 ]
