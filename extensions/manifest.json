@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension (target-only mode, persisted target + operator reference views). Operator-designated views have strict priority: KCF candidates are gated every frame against the immutable operator view bank (multi-scale template/ORB + rotation-augmented MobileNetV2 ONNX embeddings, multi-frame confirmation). A capped, low-priority auxiliary auto-learning bank runs alongside only while the candidate still strongly matches the operator views; it never modifies operator views and cannot lock onto unrelated clutter. Add View appends another operator viewpoint/distance reference (up to 5 views stored in target.json) and re-locks onto it. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension (target-only mode, persisted target). Automatic online learning is primary: the active 3-template bank adapts every few frames and a small extra embedding bank (up to 4) updates alongside the rotation-augmented MobileNetV2 ONNX embedding bank; KCF + depth-aware scale, multi-scale template/ORB re-acquisition with multi-frame confirmation. Operator Set Target and Add View views seed the banks, are persisted in target.json (up to 5 views), and Add View re-locks onto the newly dragged target box. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.8.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.9.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -296,15 +296,22 @@
         },
         "type": "system",
         "permissions": {}
+      },
+      "0.2.9": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
       }
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension (target-only mode, persisted target). Automatic online learning is primary: the active 3-template bank adapts every few frames and a small extra embedding bank (up to 4) updates alongside the rotation-augmented MobileNetV2 ONNX embedding bank; KCF + depth-aware scale, multi-scale template/ORB re-acquisition with multi-frame confirmation. Operator Set Target and Add View views seed the banks, are persisted in target.json (up to 5 views), and Add View re-locks onto the newly dragged target box. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Automatic online learning is primary: the active 3-template bank adapts every few frames and a small extra embedding bank (up to 4) updates alongside the rotation-augmented MobileNetV2 ONNX embedding bank; KCF + depth-aware scale, multi-scale template/ORB re-acquisition with multi-frame confirmation. Operator Set Target and Add View views seed the banks, are persisted in target.json (up to 5 views), and Add View re-locks onto the newly dragged target box. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.9.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.9.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
