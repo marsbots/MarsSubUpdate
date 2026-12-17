@@ -66,30 +66,6 @@
     }
   },
   {
-    "identifier": "marsub.h264-cam",
-    "name": "H264 USB Camera",
-    "description": "H264 USB (UVC) camera stream to the ground station (H.264 UDP 5600). Device Controls: resolution and FPS.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/h264-cam-0.1.1.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.1": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.imx462-cam",
     "name": "IMX462 Camera",
     "description": "IMX462 CSI camera (libcamera H.264 UDP 5601); enables the imx462 overlay on first start. Device Controls: resolution, FPS, exposure, camera controls.",
@@ -434,6 +410,37 @@
         "permissions": {}
       },
       "0.1.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.h264-cam",
+    "name": "H264 USB Camera",
+    "description": "H264 USB (UVC) camera stream to the ground station (H.264 UDP 5600). Device Controls: resolution and FPS.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/h264-cam-0.1.2.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
         "company": {
           "name": "MARSUB"
         },
