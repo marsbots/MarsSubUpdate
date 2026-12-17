@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.7.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.7.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -293,11 +293,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension (target-only mode, persisted target + operator reference views). Operator-designated views have strict priority: KCF candidates are gated every frame against the immutable operator view bank (multi-scale template/ORB + rotation-augmented MobileNetV2 ONNX embeddings, multi-frame confirmation). A capped, low-priority auxiliary auto-learning bank runs alongside only while the candidate still strongly matches the operator views; it never modifies operator views and cannot lock onto unrelated clutter. Add View appends another operator viewpoint/distance reference (up to 5 views stored in target.json) and re-locks onto it. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.7.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.8.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -315,6 +315,13 @@
         "permissions": {}
       },
       "0.2.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.8": {
         "company": {
           "name": "MARSUB"
         },
