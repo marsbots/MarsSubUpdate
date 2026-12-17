@@ -190,23 +190,6 @@
     }
   },
   {
-    "identifier": "marsub.oakd-depth",
-    "name": "OAK-D Depth Distance",
-    "description": "OAK-D centre-distance measurement from on-device stereo depth (DepthAI SDK). Serves /depth.json on :8096 and writes /home/pi/oakd-depth.json. Stop oakd-cam while running: OAK-D has a single device owner.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-depth-0.1.0.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.d405-cam",
     "name": "D405 Color Camera",
     "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
@@ -420,6 +403,30 @@
         "permissions": {}
       },
       "0.2.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.oakd-depth",
+    "name": "OAK-D Depth Distance",
+    "description": "OAK-D distance-measurement extension based on OAK-D Camera. Mirrors the base camera's live centre-depth result (:8096/depth.json) to /home/pi/oakd-depth.json and draws its own reticle/legend overlay SVG only while this extension is running.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-depth-0.2.1.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.1": {
         "company": {
           "name": "MARSUB"
         },
