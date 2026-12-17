@@ -190,23 +190,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-depth",
-    "name": "D405 Depth Distance",
-    "description": "Intel RealSense D405 centre-distance measurement from the V4L2 Z16 depth stream (5 Hz /home/pi/d405-depth.json). Stop d405-cam while running: the D405 can stream colour or depth exclusively.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-depth-0.1.0.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.oakd-depth",
     "name": "OAK-D Depth Distance",
     "description": "OAK-D centre-distance measurement from on-device stereo depth (DepthAI SDK). Serves /depth.json on :8096 and writes /home/pi/oakd-depth.json. Stop oakd-cam while running: OAK-D has a single device owner.",
@@ -413,6 +396,30 @@
         "permissions": {}
       },
       "0.2.14": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-depth",
+    "name": "D405 Depth Distance",
+    "description": "D405 distance-measurement extension based on D405 Color Camera. Uses the base camera's simultaneous librealsense depth data (normal colour video keeps streaming) and draws its own reticle/legend overlay SVG over the normal video only while this extension is running.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-depth-0.2.2.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.2": {
         "company": {
           "name": "MARSUB"
         },
