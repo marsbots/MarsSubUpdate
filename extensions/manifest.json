@@ -270,5 +270,22 @@
         "permissions": {}
       }
     }
+  },
+  {
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D color + stereo depth with host-side object detection/tracking overlay (DepthAI color/depth pipeline + NanoDet ONNX + IoU tracker, MJPEG /stream.mjpg :8096, /tracks.json, /depth.json). Stop oakd-cam while running: OAK-D has a single device owner.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
   }
 ]
