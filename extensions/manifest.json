@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, but lost targets are NOT re-acquired onto arbitrary background: re-acquisition requires strong match to the operator/reference bank with multi-frame confirmation, so moving the target out of frame stays Lost instead of switching to another object. Exclude adds the current misrecognized box to a rotation-augmented negative bank, purges matching auto-learned views, resets active templates from clean operator views and forces a re-search. Add View incrementally adds operator views/auto-learning without discarding prior learning. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.11.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.12.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -317,15 +317,22 @@
         },
         "type": "system",
         "permissions": {}
+      },
+      "0.2.12": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
       }
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.12.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.12.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
