@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension based on OAK-D Camera. Target-only mode: tracks only the user-selected box with per-box Z (persisted across service restarts) using KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves annotated MJPEG, /tracks.json, /overlay.svg and /depth.json on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.6.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.7.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -282,15 +282,22 @@
         },
         "type": "system",
         "permissions": {}
+      },
+      "0.2.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
       }
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target + reference views). Tracks only the user-selected box with KCF + depth-aware scale, strict identity gating against an immutable operator-taught view bank (no automatic drift learning), multi-scale template/ORB re-acquisition and a rotation-augmented MobileNetV2 ONNX embedding bank with multi-frame confirmation. Operator can use Add View to drag the real target again and append another viewpoint/distance reference (up to 5 views stored in target.json) without clearing the target. Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size; serves /tracks.json, /overlay.svg and annotated stream on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.7.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.7.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
