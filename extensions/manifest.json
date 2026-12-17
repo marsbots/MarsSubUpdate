@@ -190,37 +190,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-cam",
-    "name": "D405 Color Camera",
-    "description": "Intel RealSense D405 color stream to the ground station (H.264 UDP 5602). Device Controls: resolution, FPS, camera controls.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.2.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.1": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.2": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.d405-depth",
     "name": "D405 Depth Distance",
     "description": "Intel RealSense D405 centre-distance measurement from the V4L2 Z16 depth stream (5 Hz /home/pi/d405-depth.json). Stop d405-cam while running: the D405 can stream colour or depth exclusively.",
@@ -280,6 +249,44 @@
     "extension_logo": "",
     "versions": {
       "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-cam",
+    "name": "D405 Color Camera",
+    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.6.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.6": {
         "company": {
           "name": "MARSUB"
         },
