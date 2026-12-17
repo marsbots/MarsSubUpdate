@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension based on D405 Color Camera. Target-only mode: tracks only the user-selected box (persisted across service restarts) with KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves /tracks.json, /overlay.svg and annotated /stream.mjpg on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension based on OAK-D Camera. Target-only mode: tracks only the user-selected box with per-box Z (persisted across service restarts) using KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves annotated MJPEG, /tracks.json, /overlay.svg and /depth.json on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.6.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.6.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -286,11 +286,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension based on OAK-D Camera. Target-only mode: tracks only the user-selected box with per-box Z (persisted across service restarts) using KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves annotated MJPEG, /tracks.json, /overlay.svg and /depth.json on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension based on D405 Color Camera. Target-only mode: tracks only the user-selected box (persisted across service restarts) with KCF + depth-aware scale, multi-angle template/ORB re-acquisition and a lightweight MobileNetV2 ONNX embedding bank (rotation-augmented re-ID with multi-frame confirmation). Draws its own small-text overlay SVG over normal colour video with screen % position, distance and physical mm position/size, and serves /tracks.json, /overlay.svg and annotated /stream.mjpg on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.6.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.6.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
