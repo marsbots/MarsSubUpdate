@@ -219,5 +219,22 @@
         "permissions": {}
       }
     }
+  },
+  {
+    "identifier": "marsub.d405-depth",
+    "name": "D405 Depth Distance",
+    "description": "Intel RealSense D405 centre-distance measurement from the V4L2 Z16 depth stream (5 Hz /home/pi/d405-depth.json). Stop d405-cam while running: the D405 can stream colour or depth exclusively.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-depth-0.1.0.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      }
+    }
   }
 ]
