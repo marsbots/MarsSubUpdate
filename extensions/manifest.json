@@ -262,11 +262,11 @@
     }
   },
   {
-    "identifier": "marsub.d405-tracker",
-    "name": "D405 Object Tracker",
-    "description": "D405 target-tracking extension (target-only mode, persisted target). Automatic online learning is primary. Add View is INCREMENTAL: it adds the dragged crop and its auto-learning data (template, rotation embeddings, exact view embedding) to the existing learned banks without resetting prior user views or auto-learned templates/embeddings, and re-locks KCF on the new box. Set Target starts a new target with a fresh bank; user views persist in target.json up to 12 views while auto memory continues during the service session. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8098.",
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Automatic online learning is primary. Add View is INCREMENTAL: it adds the dragged crop and its auto-learning data (template, rotation embeddings, exact view embedding) to the existing learned banks without resetting prior user views or auto-learned templates/embeddings, and re-locks KCF on the new box. Set Target starts a new target with a fresh bank; user views persist in target.json up to 12 views while auto memory continues during the service session. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8099.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.10.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.10.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -314,11 +314,11 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Automatic online learning is primary. Add View is INCREMENTAL: it adds the dragged crop and its auto-learning data (template, rotation embeddings, exact view embedding) to the existing learned banks without resetting prior user views or auto-learned templates/embeddings, and re-locks KCF on the new box. Set Target starts a new target with a fresh bank; user views persist in target.json up to 12 views while auto memory continues during the service session. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8099.",
+    "identifier": "marsub.d405-tracker",
+    "name": "D405 Object Tracker",
+    "description": "D405 target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, but lost targets are NOT re-acquired onto arbitrary background: re-acquisition requires strong match to the operator/reference bank with multi-frame confirmation, so moving the target out of frame stays Lost instead of switching to another object. Exclude adds the current misrecognized box to a rotation-augmented negative bank, purges matching auto-learned views, resets active templates from clean operator views and forces a re-search. Add View incrementally adds operator views/auto-learning without discarding prior learning. Small-text overlay SVG shows screen % position, distance and physical mm position/size on :8098.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.10.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-tracker-0.2.11.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -357,6 +357,13 @@
         "permissions": {}
       },
       "0.2.10": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.11": {
         "company": {
           "name": "MARSUB"
         },
