@@ -350,51 +350,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-cam",
-    "name": "D405 Color Camera",
-    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.7.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.1": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.2": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.6": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.7": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.h264-cam",
     "name": "H264 USB Camera",
     "description": "H264 USB (UVC) camera stream to the ground station (H.264 UDP 5600). Device Controls: resolution and FPS.",
@@ -448,6 +403,58 @@
         "permissions": {}
       },
       "0.1.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-cam",
+    "name": "D405 Color Camera",
+    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.8.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.6": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.8": {
         "company": {
           "name": "MARSUB"
         },
