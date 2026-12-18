@@ -414,9 +414,9 @@
   {
     "identifier": "marsub.d405-cam",
     "name": "D405 Color Camera",
-    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, streams normal colour H.264 UDP 5602 while measuring depth simultaneously, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls. Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
+    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, serves the normal colour view as an OAK-D style HTTP MJPEG stream (/stream.mjpg on port 8097) while measuring depth simultaneously, keeps the H.264 UDP 5602 path for RMCS/legacy consumers, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls (Gain/Exposure via librealsense SDK). Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.8.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.9.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -455,6 +455,13 @@
         "permissions": {}
       },
       "0.1.8": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.9": {
         "company": {
           "name": "MARSUB"
         },
