@@ -353,65 +353,6 @@
     }
   },
   {
-    "identifier": "marsub.d405-cam",
-    "name": "D405 Color Camera",
-    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, serves the normal colour view as an OAK-D style HTTP MJPEG stream (/stream.mjpg on port 8097) while measuring depth simultaneously, keeps the H.264 UDP 5602 path for RMCS/legacy consumers, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls (Gain/Exposure via librealsense SDK). Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.9.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.1": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.2": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.6": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.7": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.8": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.1.9": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.oakd-cam",
     "name": "OAK-D Camera (DepthAI)",
     "description": "OAK-D-SR colour camera + stereo depth with centre-distance JSON (official Luxonis DepthAI SDK, no VIO). Device Controls: resolution (640x400 / 960x600 / 1280x800), FPS, white balance, brightness, contrast, saturation, sharpness, exposure mode, exposure, gain/ISO.",
@@ -469,6 +410,72 @@
         "permissions": {}
       },
       "0.6.5": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.d405-cam",
+    "name": "D405 Color Camera",
+    "description": "Intel RealSense D405 base camera: owns the D405 device via librealsense, serves the normal colour view as an OAK-D style HTTP MJPEG stream (/stream.mjpg on port 8097) while measuring depth simultaneously, keeps the H.264 UDP 5602 path for RMCS/legacy consumers, and shares local frames/depth data with D405 extensions. Device Controls: resolution, FPS, camera controls (Gain/Exposure via librealsense SDK). Exposes depth/colour stream intrinsics via /api/intrinsics for physical target position/size (mm) calculation.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/d405-cam-0.1.10.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.1": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.2": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.6": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.8": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.9": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.10": {
         "company": {
           "name": "MARSUB"
         },
