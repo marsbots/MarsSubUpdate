@@ -83,86 +83,6 @@
     }
   },
   {
-    "identifier": "marsub.oakd-tracker",
-    "name": "OAK-D Object Tracker",
-    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8099. Operator-adjustable gate thresholds in percent via /config API and PC Gates dialog (similarity, negative, 3D geometry and depth continuity), applied live and persisted in tracker_config.json. Default reacq_ref_pct tuned to 80% from field testing.",
-    "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.14.zip",
-    "extension_logo": "",
-    "versions": {
-      "0.1.0": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "camera",
-        "permissions": {}
-      },
-      "0.2.6": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.7": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.8": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.9": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.10": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.11": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.12": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.13": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      },
-      "0.2.14": {
-        "company": {
-          "name": "MARSUB"
-        },
-        "type": "system",
-        "permissions": {}
-      }
-    }
-  },
-  {
     "identifier": "marsub.d405-depth",
     "name": "D405 Depth Distance",
     "description": "D405 distance-measurement extension based on D405 Color Camera. Uses the base camera's simultaneous librealsense depth data (normal colour video keeps streaming) and draws its own reticle/legend overlay SVG over the normal video only while this extension is running.",
@@ -501,6 +421,93 @@
           "name": "MARSUB"
         },
         "type": "camera",
+        "permissions": {}
+      }
+    }
+  },
+  {
+    "identifier": "marsub.oakd-tracker",
+    "name": "OAK-D Object Tracker",
+    "description": "OAK-D target-tracking extension (target-only mode, persisted target). Auto-learning tracks while the target is visible, and tracking/re-acquisition now fuses 3D depth geometry with image appearance: every KCF candidate, local/global template/ORB match, embedding-grid window and pending confirmation must satisfy depth + expected physical pixel-size consistency (area*depth^2 invariant, depth continuity near last-good depth), and embedding-grid search skips 3D-incompatible windows before re-ID. Moving the target out of frame stays Lost instead of switching to background; strong re-acquisition thresholds + negative Exclude bank (current misrecognized box, purges matching auto views, resets active templates) + incremental Add View (up to 12 persisted views). Overlay shows screen %, distance and X/Y mm size on :8099. Operator-adjustable gate thresholds in percent via /config API and PC Gates dialog (similarity, negative, 3D geometry and depth continuity), applied live and persisted in tracker_config.json. Default reacq_ref_pct tuned to 80% from field testing.",
+    "docker": null,
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/oakd-tracker-0.2.15.zip",
+    "extension_logo": "",
+    "versions": {
+      "0.1.0": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.2.6": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.7": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.8": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.9": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.10": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.11": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.12": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.13": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.14": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
+        "permissions": {}
+      },
+      "0.2.15": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "system",
         "permissions": {}
       }
     }
