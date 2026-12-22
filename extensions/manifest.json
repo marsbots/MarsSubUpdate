@@ -4,7 +4,7 @@
     "name": "MV-SUA630M Camera (Scanner)",
     "description": "Underwater scanner camera (MV-SUA630M, MJPEG port 8766) and OpenRB-150 serial bridge (TCP 8767). CW90 rotated 768x960 for MARSUB. Wait ~10 s after install for the stream to start. Device Controls: resolution, stream FPS, auto exposure, exposure, gain, gamma, contrast.",
     "docker": null,
-    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/rov-scanner-0.1.10.zip",
+    "zip": "https://github.com/marsbots/MarsSubUpdate/releases/download/extensions-2/rov-scanner-0.1.11.zip",
     "extension_logo": "",
     "versions": {
       "0.1.0": {
@@ -71,6 +71,13 @@
         "permissions": {}
       },
       "0.1.10": {
+        "company": {
+          "name": "MARSUB"
+        },
+        "type": "camera",
+        "permissions": {}
+      },
+      "0.1.11": {
         "company": {
           "name": "MARSUB"
         },
